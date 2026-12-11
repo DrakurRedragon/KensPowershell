@@ -1,4 +1,4 @@
-# Enter the top path in the first variable.  It will give you every subfolder one level down and tell you the 
+# Enter the top path in the first variable.  It will give you every subfolder one level down and tell you the latest write time between folders and subfiles
 
 $topPath = "E:\PREMIERDC01\PT\Media"
 $folderResults = @()
